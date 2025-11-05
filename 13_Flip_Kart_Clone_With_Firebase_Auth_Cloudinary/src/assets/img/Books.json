@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Atomic Habits",
+    "author": "James Clear",
+    "desc": "An easy & proven way to build good habits & break bad ones.",
+    "price": 399,
+    "image": "https://m.media-amazon.com/images/I/91bYsX41DVL._SY466_.jpg",
+    "genre": "Self-help",
+    "publishDate": "2018-10-16"
+  },
+  {
+    "name": "The Alchemist",
+    "author": "Paulo Coelho",
+    "desc": "A philosophical story about following your dreams.",
+    "price": 299,
+    "image": "https://m.media-amazon.com/images/I/71aFt4+OTOL._SY466_.jpg",
+    "genre": "Fiction",
+    "publishDate": "1988-04-15"
+  },
+  {
+    "name": "Ikigai",
+    "author": "Francesc Miralles",
+    "desc": "The Japanese secret to a long and happy life.",
+    "price": 349,
+    "image": "https://m.media-amazon.com/images/I/81l3rZK4lnL._SY466_.jpg",
+    "genre": "Philosophy",
+    "publishDate": "2016-09-27"
+  },
+  {
+    "name": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "desc": "What the rich teach their kids about money.",
+    "price": 299,
+    "image": "https://m.media-amazon.com/images/I/71lMaiN3yVL._SY466_.jpg",
+    "genre": "Finance",
+    "publishDate": "1997-04-01"
+  },
+  {
+    "name": "Wings of Fire",
+    "author": "A. P. J. Abdul Kalam",
+    "desc": "Autobiography of India’s missile man and president.",
+    "price": 199,
+    "image": "https://m.media-amazon.com/images/I/81drfTT9ZfL._SY466_.jpg",
+    "genre": "Autobiography",
+    "publishDate": "1999-01-01"
+  },
+  {
+    "name": "Do Epic Shit",
+    "author": "Ankur Warikoo",
+    "desc": "Life, money, and success lessons from Warikoo.",
+    "price": 250,
+    "image": "https://m.media-amazon.com/images/I/61-7bAt9kEL._SY466_.jpg",
+    "genre": "Motivational",
+    "publishDate": "2021-12-27"
+  },
+  {
+    "name": "Think and Grow Rich",
+    "author": "Napoleon Hill",
+    "desc": "Classic guide to wealth and personal achievement.",
+    "price": 180,
+    "image": "https://m.media-amazon.com/images/I/71UypkUjStL._SY466_.jpg",
+    "genre": "Self-help",
+    "publishDate": "1937-08-01"
+  },
+  {
+    "name": "You Can Win",
+    "author": "Shiv Khera",
+    "desc": "A step-by-step guide to success and motivation.",
+    "price": 225,
+    "image": "https://m.media-amazon.com/images/I/71nhvIR1+ZL._SY466_.jpg",
+    "genre": "Motivational",
+    "publishDate": "1998-07-10"
+  },
+  {
+    "name": "1984",
+    "author": "George Orwell",
+    "desc": "A chilling vision of a totalitarian future.",
+    "price": 320,
+    "image": "https://m.media-amazon.com/images/I/71kxa1-0mfL._SY466_.jpg",
+    "genre": "Dystopian",
+    "publishDate": "1949-06-08"
+  },
+  {
+    "name": "The Power of Your Subconscious Mind",
+    "author": "Joseph Murphy",
+    "desc": "Unlock your subconscious to achieve success.",
+    "price": 210,
+    "image": "https://m.media-amazon.com/images/I/61gP95RKxhL._SY466_.jpg",
+    "genre": "Psychology",
+    "publishDate": "1963-01-01"
+  }
+]
